@@ -26,7 +26,7 @@
     $('#horario').innerHTML = X[lang].days.map((n, i) =>
       `<tr${i === d ? ' class="hoje"' : ''}><td>${n}</td><td>19:30 — ${late(i) ? '01:00' : '00:00'}</td></tr>`).join('');
   }
-  const pages = () => [1, 2, 3].map(n => `img/carta-${lang}-${n}.webp`).concat('img/carta-4.webp');
+  const pages = () => [1, 2, 3].map(n => `img/carta-${lang}-${n}.webp?v=3`).concat('img/carta-4.webp?v=3');
   function apply() {
     pages().forEach((s, i) => { $(`#book [data-p="${i + 1}"]`).src = s; });
     const d = { ...T[lang], ...X[lang] };
