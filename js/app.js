@@ -77,7 +77,7 @@
     kind = k; cur = i; back = document.activeElement;
     const s = k === 'reel' ? R.map(n => `<div class="slide"><video playsinline loop preload="none" poster="img/reel-${n}.jpg" data-src="video/${n}.mp4"></video></div>`)
       : k === 'foto' ? G.map(n => `<div class="slide"><img src="img/${n}.webp" alt="" loading="lazy"></div>`)
-      : ['<div class="slide"><img src="img/carta.webp" alt="Carta KOKKO"></div>'];
+      : ['<div class="slide"><img src="img/carta.webp?v=2" alt="Carta KOKKO"></div>'];
     track.innerHTML = s.join('');
     box.hidden = false; box.classList.toggle('zoom', k === 'carta');
     box.querySelectorAll('.nav').forEach(b => b.hidden = k === 'carta');
