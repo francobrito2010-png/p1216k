@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch.png">
 <link rel="preload" href="fonts/cormorant-300.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css?v=7">
+<link rel="stylesheet" href="css/styles.css?v=8">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"KOKKO","servesCuisine":["Pan-Asian","Japanese","Chinese"],"telephone":"+351912302220","email":"reservations@kokko.pt","acceptsReservations":"https://reservation.umai.io/pt/widget/kokko","priceRange":"€€€","address":{"@type":"PostalAddress","streetAddress":"R. da Fonte 221","postalCode":"4480-088","addressLocality":"Árvore, Vila do Conde","addressCountry":"PT"},"sameAs":["https://www.instagram.com/justcallmekokko/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"19:30","closes":"00:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"19:30","closes":"01:00"}]}</script>
 </head>
 <body>
@@ -102,7 +102,7 @@
     <img data-p="1" src="img/carta-pt-1.webp?v=3" alt="Carta · Dim sum e entradas" role="button" tabindex="0" loading="lazy" width="1000" height="1780">
     <img data-p="2" src="img/carta-pt-2.webp?v=3" alt="Carta · Sushi e sashimi" role="button" tabindex="0" loading="lazy" width="1000" height="1780">
     <img data-p="3" src="img/carta-pt-3.webp?v=3" alt="Carta · Cozinha, robata e tempura" role="button" tabindex="0" loading="lazy" width="1000" height="1780">
-    <img data-p="4" src="img/carta-4.webp?v=3" alt="Carta · Sobremesas / Desserts" role="button" tabindex="0" loading="lazy" width="1000" height="1780">
+    <img data-p="4" src="img/carta-pt-4.webp?v=8" alt="Carta · Sobremesas" role="button" tabindex="0" loading="lazy" width="1000" height="1780">
   </div>
   <div class="dots" id="bookDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
   <p class="hint" data-t="menu_hint"></p>
@@ -132,11 +132,11 @@
     <div><strong>4,5</strong><span>Google · <i data-t="s_google">95 opiniões</i></span></div>
   </div>
   <div class="quotes snap" data-dots>
-    <blockquote lang="pt-PT"><p>O restaurante Kokko superou todas as minhas expectativas!</p><cite>Shirley Fragoso · Google</cite></blockquote>
-    <blockquote lang="pt-PT"><p>Adorei a experiência no Kokko!</p><cite>David Ballesteros · Google</cite></blockquote>
-    <blockquote lang="pt-PT"><p>Outro grande diferencial foi o serviço.</p><cite>Cacau Barcellos · Google</cite></blockquote>
-    <blockquote lang="pt-PT"><p>Sem dúvida, voltaremos!</p><cite>Nádia · Tripadvisor</cite></blockquote>
-    <blockquote lang="pt-PT"><p>Inspirada nos excêntricos anos 30 de Xangai, há uma pérola gastronómica do oriente em Vila do Conde</p><cite>Expresso · Boa Cama Boa Mesa</cite></blockquote>
+    <blockquote lang="pt-PT"><p data-t="q1">O restaurante Kokko superou todas as minhas expectativas!</p><cite>Shirley Fragoso · Google</cite></blockquote>
+    <blockquote lang="pt-PT"><p data-t="q2">Adorei a experiência no Kokko!</p><cite>David Ballesteros · Google</cite></blockquote>
+    <blockquote lang="pt-PT"><p data-t="q3">Outro grande diferencial foi o serviço.</p><cite>Cacau Barcellos · Google</cite></blockquote>
+    <blockquote lang="pt-PT"><p data-t="q4">Sem dúvida, voltaremos!</p><cite>Nádia · Tripadvisor</cite></blockquote>
+    <blockquote lang="pt-PT"><p data-t="q5">Inspirada nos excêntricos anos 30 de Xangai, há uma pérola gastronómica do oriente em Vila do Conde</p><cite>Expresso · Boa Cama Boa Mesa</cite></blockquote>
   </div>
 </section>
 
@@ -149,7 +149,7 @@
   <a class="card rv" href="https://reservation.umai.io/pt/widget/kokko#giftcard" target="_blank" rel="noopener">
     <img class="bg" src="img/gift.webp" alt="" loading="lazy">
     <img class="kk" src="img/kk.png" alt="" loading="lazy">
-    <span class="t">Gift Card</span>
+    <span class="t" data-t="gift_card">Cartão-presente</span>
     <span class="h" data-t="gift_hint"></span>
   </a>
 </section>
@@ -172,8 +172,8 @@
   <img class="kk" src="img/kk.png" alt="KOKKO" loading="lazy">
   <p class="line" data-t="foot_line"></p>
   <p class="small">R. da Fonte 221 · Árvore, Vila do Conde<br><a href="https://www.instagram.com/justcallmekokko/" target="_blank" rel="noopener">Instagram @justcallmekokko</a></p>
-  <p class="small"><a href="privacidade.html">Privacidade</a> · <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener">Livro de Reclamações</a></p>
-  <p class="credit">© 2026 KOKKO · Demo · Design e desenvolvimento Franco Brito</p>
+  <p class="small"><a href="privacidade.html" data-t="f_priv">Privacidade</a> · <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener" data-t="f_livro">Livro de Reclamações</a></p>
+  <p class="credit" data-t="f_credit">© 2026 KOKKO · Demo · Design e desenvolvimento Franco Brito</p>
 </footer>
 
 <div class="seal" aria-hidden="true">✦ Demo · Franco Brito</div>
@@ -192,6 +192,6 @@
   <button class="snd" hidden aria-label="Som"></button>
 </div>
 
-<script src="js/app.js" defer></script>
+<script src="js/app.js?v=8" defer></script>
 </body>
 </html>
