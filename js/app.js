@@ -1,5 +1,5 @@
 (() => {
-  const T = {"pt":{"hero_line":"A noite começa à porta.","hist_eyebrow":"A lenda","hist_title":"Chamava-se Kokko","hist_p1":"Xangai, anos 30. Conta a lenda que, entre os clubes clandestinos da cidade, havia uma mulher de quem pouco se sabia. Chamava-se Kokko.","hist_p2":"Carregue no botão. A porta abre-se devagar. Na sala, um dragão dourado paira sobre as mesas. No bar, as franjas descem do teto entre espelhos e brocados.","hist_p3":"Na cozinha pan-asiática do KOKKO, há o lume da robata japonesa e o vapor do dim sum, feito em casa.","star_eyebrow":"À mesa","star_title":"Três pratos da casa","star1_name":"Preguinho japonês","star1_desc":"A nossa versão do prego em pão. Japanese French toast com lombo de wagyu A5 do Japão. O caviar é opcional.","star2_name":"Ovos rotos de atum","star2_desc":"Ovos rotos, aqui com atum.","star3_name":"The Shell","star3_desc":"Dentro de uma concha, doze peças de sushi e doze de sashimi.","menu_eyebrow":"A carta","menu_title":"Birth of the Dragon","menu_hint":"Toque para ampliar","gal_eyebrow":"Galeria","gal_title":"Entre espelhos e brocados","vid_eyebrow":"Em filme","vid_title":"A porta abre-se","vid_hint":"Toque para ver com som","rev_eyebrow":"Opiniões","rev_title":"À mesa, nas suas palavras","gift_eyebrow":"Para oferecer","gift_title":"Cartão-presente KOKKO","gift_text":"Há alguém com quem gostaria de partilhar este segredo? Ofereça um jantar no KOKKO.","gift_hint":"Toque para oferecer","loc_eyebrow":"Vila do Conde","loc_title":"Como chegar","loc_text":"Em Árvore, Vila do Conde, procure o número 221 da Rua da Fonte. À porta, carregue no botão.","foot_line":"Do outro lado da porta, KOKKO."},"en":{"hero_line":"The night begins at the door.","hist_eyebrow":"The legend","hist_title":"Her name was Kokko","hist_p1":"Shanghai, the 1930s. Legend has it that a woman moved through the city’s underground clubs. Little was known about her beyond her name. Kokko.","hist_p2":"Press the button. The door opens slowly. A golden dragon hangs above the tables. In the bar, fringe falls from the ceiling amid mirrors and brocade.","hist_p3":"In KOKKO’s pan-Asian kitchen, the Japanese robata glows. We make our dim sum in-house and cook it over steam.","star_eyebrow":"At the table","star_title":"Three house specialities","star1_name":"Preguinho japonês","star1_desc":"Our take on the Portuguese steak sandwich. Japanese French toast with Japanese A5 wagyu striploin. Add caviar if you wish.","star2_name":"Broken eggs with tuna","star2_desc":"Our take on ovos rotos pairs broken eggs with tuna.","star3_name":"The Shell","star3_desc":"Twelve pieces of sushi and twelve of sashimi, served inside a shell.","menu_eyebrow":"The menu","menu_title":"Birth of the Dragon","menu_hint":"Tap to enlarge","gal_eyebrow":"Gallery","gal_title":"Mirrors and brocade","vid_eyebrow":"On film","vid_title":"The door opens","vid_hint":"Tap to watch with sound","rev_eyebrow":"Reviews","rev_title":"In our guests’ words","gift_eyebrow":"An invitation","gift_title":"KOKKO Gift Card","gift_text":"Who would you share this secret with? Give them an evening at KOKKO.","gift_hint":"Tap to send a gift","loc_eyebrow":"Vila do Conde","loc_title":"Finding us","loc_text":"Look for number 221 on Rua da Fonte in Árvore, Vila do Conde. Press the button at the door.","foot_line":"On the other side of the door, KOKKO."}};
+  const T = {"pt":{"hero_line":"A noite começa à porta.","hist_eyebrow":"A lenda","hist_title":"Chamava-se Kokko","hist_p1":"Xangai, anos 30. Conta a lenda que, entre os clubes clandestinos da cidade, havia uma mulher de quem pouco se sabia. Chamava-se Kokko.","hist_p2":"Carregue no botão. A porta abre-se devagar. Na sala, um dragão dourado paira sobre as mesas. No bar, as franjas descem do teto entre espelhos e brocados.","hist_p3":"Na cozinha pan-asiática do KOKKO, há o lume da robata japonesa e o vapor do dim sum, feito em casa.","star_eyebrow":"À mesa","star_title":"Três pratos da casa","star1_name":"Preguinho japonês","star1_desc":"A nossa versão do prego em pão. Japanese French toast com lombo de wagyu A5 do Japão. O caviar é opcional.","star2_name":"Ovos rotos de atum","star2_desc":"Ovos rotos, aqui com atum.","star3_name":"The Shell","star3_desc":"Dentro de uma concha, doze peças de sushi e doze de sashimi.","menu_eyebrow":"A carta","menu_title":"Birth of the Dragon","menu_hint":"Deslize · toque para ampliar","gal_eyebrow":"Galeria","gal_title":"Entre espelhos e brocados","vid_eyebrow":"Em filme","vid_title":"A porta abre-se","vid_hint":"Toque para ver com som","rev_eyebrow":"Opiniões","rev_title":"À mesa, nas suas palavras","gift_eyebrow":"Para oferecer","gift_title":"Cartão-presente KOKKO","gift_text":"Há alguém com quem gostaria de partilhar este segredo? Ofereça um jantar no KOKKO.","gift_hint":"Toque para oferecer","loc_eyebrow":"Vila do Conde","loc_title":"Como chegar","loc_text":"Em Árvore, Vila do Conde, procure o número 221 da Rua da Fonte. À porta, carregue no botão.","foot_line":"Do outro lado da porta, KOKKO."},"en":{"hero_line":"The night begins at the door.","hist_eyebrow":"The legend","hist_title":"Her name was Kokko","hist_p1":"Shanghai, the 1930s. Legend has it that a woman moved through the city’s underground clubs. Little was known about her beyond her name. Kokko.","hist_p2":"Press the button. The door opens slowly. A golden dragon hangs above the tables. In the bar, fringe falls from the ceiling amid mirrors and brocade.","hist_p3":"In KOKKO’s pan-Asian kitchen, the Japanese robata glows. We make our dim sum in-house and cook it over steam.","star_eyebrow":"At the table","star_title":"Three house specialities","star1_name":"Preguinho japonês","star1_desc":"Our take on the Portuguese steak sandwich. Japanese French toast with Japanese A5 wagyu striploin. Add caviar if you wish.","star2_name":"Broken eggs with tuna","star2_desc":"Our take on ovos rotos pairs broken eggs with tuna.","star3_name":"The Shell","star3_desc":"Twelve pieces of sushi and twelve of sashimi, served inside a shell.","menu_eyebrow":"The menu","menu_title":"Birth of the Dragon","menu_hint":"Swipe · tap to enlarge","gal_eyebrow":"Gallery","gal_title":"Mirrors and brocade","vid_eyebrow":"On film","vid_title":"The door opens","vid_hint":"Tap to watch with sound","rev_eyebrow":"Reviews","rev_title":"In our guests’ words","gift_eyebrow":"An invitation","gift_title":"KOKKO Gift Card","gift_text":"Who would you share this secret with? Give them an evening at KOKKO.","gift_hint":"Tap to send a gift","loc_eyebrow":"Vila do Conde","loc_title":"Finding us","loc_text":"Look for number 221 on Rua da Fonte in Árvore, Vila do Conde. Press the button at the door.","foot_line":"On the other side of the door, KOKKO."}};
   const X = {
     pt: { nav_carta: 'Carta', m1: 'Início', m2: 'A lenda', m3: 'À mesa', m4: 'A carta', m5: 'Galeria', m6: 'Em filme', m7: 'Opiniões', m8: 'Cartão-presente', m9: 'Morada e horário',
       b_call: 'Ligar', b_book: 'Reservar', b_go: 'Chegar', h_week: 'Domingo a quinta', h_end: 'Sexta e sábado',
@@ -26,7 +26,9 @@
     $('#horario').innerHTML = X[lang].days.map((n, i) =>
       `<tr${i === d ? ' class="hoje"' : ''}><td>${n}</td><td>19:30 — ${late(i) ? '01:00' : '00:00'}</td></tr>`).join('');
   }
+  const pages = () => [1, 2, 3].map(n => `img/carta-${lang}-${n}.webp`).concat('img/carta-4.webp');
   function apply() {
+    pages().forEach((s, i) => { $(`#book [data-p="${i + 1}"]`).src = s; });
     const d = { ...T[lang], ...X[lang] };
     $$('[data-t]').forEach(e => { if (d[e.dataset.t]) e.textContent = d[e.dataset.t]; });
     document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
@@ -77,10 +79,9 @@
     kind = k; cur = i; back = document.activeElement;
     const s = k === 'reel' ? R.map(n => `<div class="slide"><video playsinline loop preload="none" poster="img/reel-${n}.jpg" data-src="video/${n}.mp4"></video></div>`)
       : k === 'foto' ? G.map(n => `<div class="slide"><img src="img/${n}.webp" alt="" loading="lazy"></div>`)
-      : ['<div class="slide"><img src="img/carta.webp?v=2" alt="Carta KOKKO"></div>'];
+      : pages().map(s => `<div class="slide"><img src="${s}" alt="Carta KOKKO"></div>`);
     track.innerHTML = s.join('');
-    box.hidden = false; box.classList.toggle('zoom', k === 'carta');
-    box.querySelectorAll('.nav').forEach(b => b.hidden = k === 'carta');
+    box.hidden = false; box.classList.toggle('carta-box', k === 'carta');
     snd.hidden = k !== 'reel';
     document.body.classList.add('lock'); hero.pause();
     track.scrollLeft = i * track.clientWidth; track.scrollTop = 0;
@@ -103,17 +104,16 @@
   box.querySelector('.n').onclick = () => go(1);
   snd.onclick = () => { muted = !muted; label(); play(); };
   track.addEventListener('scroll', () => {
-    if (kind === 'carta') return;
     const n = Math.round(track.scrollLeft / track.clientWidth);
-    if (n !== cur) { cur = n; if (kind === 'reel') play(); }
+    if (n !== cur) { track.children[cur]?.classList.remove('big'); cur = n; if (kind === 'reel') play(); }
   }, { passive: true });
   track.addEventListener('click', e => {
     if (kind === 'carta' && e.target.tagName === 'IMG') {
       const im = e.target, r = im.getBoundingClientRect(), fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
-      const big = im.classList.toggle('big');
+      const sl = im.parentElement, big = sl.classList.toggle('big');
       requestAnimationFrame(() => {
-        track.scrollLeft = big ? fx * im.offsetWidth - innerWidth / 2 : 0;
-        track.scrollTop = big ? fy * im.offsetHeight + 60 - innerHeight / 2 : 0;
+        sl.scrollLeft = big ? fx * im.offsetWidth - sl.clientWidth / 2 : 0;
+        sl.scrollTop = big ? fy * im.offsetHeight - sl.clientHeight / 2 : 0;
       });
     } else if (kind === 'reel' && e.target.tagName === 'VIDEO') {
       e.target.paused ? e.target.play() : e.target.pause();
@@ -121,12 +121,27 @@
   });
   addEventListener('keydown', e => {
     if (e.key === 'Escape') { close(); setMenu(false); }
-    if (!box.hidden && kind !== 'carta') { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }
-    if (box.hidden && (e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.sheet,.grid figure')) { e.preventDefault(); e.target.click(); }
+    if (!box.hidden) { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }
+    if (box.hidden && (e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.book img,.grid figure')) { e.preventDefault(); e.target.click(); }
   });
   $('#reels').addEventListener('click', e => { const b = e.target.closest('.reel'); if (b) open('reel', +b.dataset.i); });
   grid.addEventListener('click', e => { const f = e.target.closest('figure'); if (f) open('foto', +f.dataset.i); });
-  $('#sheet').onclick = () => open('carta', 0);
+  const book = $('#book');
+  book.addEventListener('click', e => { if (e.target.dataset.p) open('carta', e.target.dataset.p - 1); });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, narrow = matchMedia('(max-width:899px)');
+  function turn() {
+    const mid = book.getBoundingClientRect().left + book.clientWidth / 2;
+    let best = 0, dist = 1e9;
+    [...book.children].forEach((im, i) => {
+      const step = im.offsetWidth + 12, x = im.offsetLeft - book.children[0].offsetLeft - book.scrollLeft, d = Math.max(-1, Math.min(1, x / step));
+      if (Math.abs(x) < dist) { dist = Math.abs(x); best = i; }
+      im.style.transformOrigin = d < 0 ? 'right center' : 'left center';
+      im.style.transform = narrow.matches && !still ? `perspective(1100px) rotateY(${d * -32}deg)` : '';
+    });
+    [...$('#bookDots').children].forEach((x, i) => x.classList.toggle('on', i === best));
+  }
+  book.addEventListener('scroll', turn, { passive: true });
+  narrow.addEventListener('change', turn); turn();
 
   // carousel dots
   $$('[data-dots]').forEach(el => {
